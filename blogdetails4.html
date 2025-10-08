@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toy world</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />   
+     <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!------------------navbar-------------------->
+    <a href=""></a>
+    <section id="header">
+        <a href="#"><img src="toyimg/logo2.jpeg"class="logo"width="100px"height="100px"></a>
+        <div>
+            <ul id="navbar">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a class="active" href="Blog.html">Blog</a></li>
+                <li><a href="About.html">About</a></li>
+                <li><a href="Contact.html">Contact</a></li>
+              <!--- <li><a href="index.html"></a></li>---->
+              <a href="#"><i class="fa fa-shopping-bag bag"></i></a>
+            </ul>
+        </div>
+        <div id="mobile">
+            <a href="#"><i class="fa fa-shopping-bag bag"></i></a>
+            <i id="bar"class="fas fa-outdent"></i>
+            
+        </div> 
+    </section>
+        <!-------------homepage first----------------->
+        <section id="page-header" class="blog-header">
+            <h2>#Readmore</h2>
+
+            <p>Read all case studies about our products!</p>
+        </section>
+<!------------blog-details-------------------->
+<section id="blog-container">
+    <div class="blog-post">
+        <div class="post">
+            <img src="toyimg/Blog4.jpg" alt="">
+                <p>
+                    Get ready to shop squish for a new level of squishy fun with Squish-a-longs, the latest addition to the Squishmallows family! An adorable and portable collectible with a collector's guide, Squish-a-longs Mini-Squish, made of squeezable plastic, is perfect with its 1-inch size! 
+
+                    <br>
+                    <br>
+                    Materials: Soft toys are traditionally made from fabrics like cotton, polyester, or fleece. They are filled with materials like polyester fiberfill or cotton batting, giving them a firm yet huggable texture.
+
+
+                </p>
+            <div class="page-btn">
+                <a href="Blog.html"><span class="next">&#8592; Back to Blog</span></a>
+            </div>
+        
+        </div>
+    </div>
+</section>
+        <!-------------footer----------------->
+        <footer>
+            <div class="row">
+            <div class="col">
+            <img src="toyimg/logo.jpeg"height="130px",width="130px"> 
+            <p>"Great selection, excellent service, and good prices! <br>The staff were very helpful and made sure I found the right shoes.Highly recommended!"</p>               
+            </div>
+            <div class="col">
+                <h3>Office <div class="underline"><span></span></div></h3>
+                <p>ITPL Road</p>
+                <p>Whitefeild, Bangalore</p>
+                <P>Karnataka , PIN 145205, India</P>
+                <p class="email-id">divyapatil77777@gmail.com</p>
+                <p class="email-id">aparnadode@gmail.com</p>
+                <h4>+91 012345679</h4>
+            </div>
+            <div class="col">
+                <h3>Links <div class="underline"><span></span></div></h3>
+                <ul>
+                    <li><a href="">Home</a></li>
+                    <li><a href="">Shop</a></li>
+                    <li><a href="">Blog</a></li>
+                    <li><a href="">About</a></li>
+                    <li><a href="">Contact</a></li>
+                </ul>
+            </div>
+            <div class="col">
+                <h3>Newsletter <div class="underline"><span></span></div></h3>
+                <form>
+                    <i class="fa-regular fa-envelope"></i>
+                    <input type="email" placeholder="Enter your email id" required>
+                    <button type="submit"><i class="fa-solid fa-arrow-right"></i></button>
+                </form>
+                <div class="socialmediaicon">
+                    <i class="fa-brands fa-facebook"></i>
+                    <i class="fa-brands fa-whatsapp"></i>
+                    <i class="fa-brands fa-twitter"></i>
+                    <i class="fa-brands fa-pinterest"></i>
+                </div>
+            </div>
+            </div>
+           <!-----<p class="copyright">X-Stream Shoes Shop- All Right Reserved</p>---->
+        </footer>
+         
+     
+
+    <script src="script.js"></script>
+    <script>
+        jQuery(document).ready(function($){
+            $('.slider-img').on('click',function(){
+                $('.slider-img').removeClass('active');
+                $(this).addClass('active');
+            })
+        });
+
+    </script>
+</body>
+</html>

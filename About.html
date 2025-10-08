@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toy world</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />   
+     <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!------------------navbar-------------------->
+    <a href=""></a>
+    <section id="header">
+        <a href="#"><img src="toyimg/logo2.jpeg"class="logo"width="100px"height="100px"></a>
+        <div>
+            <ul id="navbar">
+                <li><a  href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="Blog.html">Blog</a></li>
+                <li><a class="active" href="About.html">About</a></li>
+                <li><a href="Contact.html">Contact</a></li>
+              <!--- <li><a href="index.html"></a></li>---->
+              <a href="#"><i class="fa fa-shopping-bag bag"></i></a>
+            </ul>
+        </div>
+        <div id="mobile">
+            <a href="#"><i class="fa fa-shopping-bag bag"></i></a>
+            <i id="bar"class="fas fa-outdent"></i>
+            
+        </div> 
+    </section>
+        <!--------------About us------------->
+        <section id="About-head" class="section-p1">
+            <img src="toyimg/Aboutimg1.jpg" alt="about">
+            <div>
+            <h2>Who We Are?</h2><br>
+            <p>Welcome to ToyWorld, your ultimate destination for all things toys! We are passionate about bringing joy and smiles to children (and adults) with a carefully curated selection of toys, games, and educational products that spark creativity, imagination, and fun.
+<br>
+
+            At ToyWorld, we believe in offering high-quality, safe, and unique toys for all ages. Whether you’re shopping for a birthday, holiday, or just because, we have something perfect for every occasion. From timeless classics to the latest trends, our diverse range ensures that every child finds something they’ll love.
+            </p>
+                    <br>
+                <abbr title="">Whats your defining ToyWorld memory?</abbr>
+                <br><br>
+            
+                <marquee bgcolor="#ccc" loop="-1" scrollamount="7" width="600">By shopping with us enjoy your experience with ToyWorld</marquee>
+            </div>
+            </section>
+            <!-------------About app------------>
+                <section id="About-app" class="section-p1">
+                   <h2>Download Our <a href="#">App</a></h2>
+                    <div class="video">
+                    <video autoplay muted loop src="img\app vedio.mp4"></video> 
+                   </div>
+                </section>
+                
+        <!-------------signup bar------------>
+        <section id="signupbar"class="section-p1">
+            <div class="text">
+                <h4>Sign Up For <span>Toyworld</span> and get 20% off</h4>
+                <p>Get Email Updates about our latest shop and <span>Special Offer.</span></p>
+            </div>
+            <div class="form">
+                <input type="text"placeholder="Your email address">
+                <button>Sign Up</button>
+            </div>
+        </section>
+        <!-------------footer----------------->
+        <footer>
+            <div class="row">
+            <div class="col">
+            <img src="toyimg/logo.jpeg"height="130px",width="130px"> 
+            <p>"Great selection, excellent service, and good prices! <br>The staff were very helpful and made sure I found the right shoes.Highly recommended!"</p>               
+            </div>
+            <div class="col">
+                <h3>Office <div class="underline"><span></span></div></h3>
+                <p>ITPL Road</p>
+                <p>Whitefeild, Bangalore</p>
+                <P>Karnataka , PIN 145205, India</P>
+                <p class="email-id">divyapatil77777@gmail.com</p>
+                <p class="email-id">aparnadode@gmail.com</p>
+                <h4>+91 012345679</h4>
+            </div>
+            <div class="col">
+                <h3>Links <div class="underline"><span></span></div></h3>
+                <ul>
+                    <li><a href="">Home</a></li>
+                    <li><a href="">Shop</a></li>
+                    <li><a href="">Blog</a></li>
+                    <li><a href="">About</a></li>
+                    <li><a href="">Contact</a></li>
+                </ul>
+            </div>
+            <div class="col">
+                <h3>Newsletter <div class="underline"><span></span></div></h3>
+                <form>
+                    <i class="fa-regular fa-envelope"></i>
+                    <input type="email" placeholder="Enter your email id" required>
+                    <button type="submit"><i class="fa-solid fa-arrow-right"></i></button>
+                </form>
+                <div class="socialmediaicon">
+                    <i class="fa-brands fa-facebook"></i>
+                    <i class="fa-brands fa-whatsapp"></i>
+                    <i class="fa-brands fa-twitter"></i>
+                    <i class="fa-brands fa-pinterest"></i>
+                </div>
+            </div>
+            </div>
+           <!-----<p class="copyright">X-Stream Shoes Shop- All Right Reserved</p>---->
+        </footer>
+         
+     
+
+    <script src="script.js"></script>
+    <script>
+        jQuery(document).ready(function($){
+            $('.slider-img').on('click',function(){
+                $('.slider-img').removeClass('active');
+                $(this).addClass('active');
+            })
+        });
+
+    </script>
+</body>
+</html>
